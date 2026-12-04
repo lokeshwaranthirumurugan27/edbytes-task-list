@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <title>My Task List | Student Project</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">STUDENT PRODUCTIVITY</p>
+      <h1>My Task List<span>.</span></h1>
+      <p class="intro">A simple space to capture what needs to get done.</p>
+    </header>
+
+    <section class="task-panel" aria-labelledby="tasks-heading">
+      <div class="panel-heading">
+        <div>
+          <p class="eyebrow">YOUR WORKSPACE</p>
+          <h2 id="tasks-heading">Tasks</h2>
+        </div>
+        <span class="task-count" id="count">0 tasks</span>
+      </div>
+
+      <form id="form" class="task-form">
+        <label class="visually-hidden" for="text">New task</label>
+        <input id="text" name="task" type="text" maxlength="200"
+               placeholder="e.g. Review Java notes" autocomplete="off">
+        <button type="submit">Add task <span aria-hidden="true">+</span></button>
+      </form>
+
+      <p id="message" class="message" role="status" aria-live="polite"></p>
+      <ul id="list" class="task-list" aria-label="Your tasks"></ul>
+      <p class="storage-note"><span aria-hidden="true">●</span> Tasks are saved in this browser on this device.</p>
+    </section>
+
+    <footer>Built with HTML, CSS and JavaScript · EdBytes FSD-02</footer>
+  </main>
+</body>
+</html>
